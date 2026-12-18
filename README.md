@@ -5,7 +5,7 @@
 
 2026 부산광역시 빅데이터 활용 경진대회(DX CHALLENGE) 트랙1 출품 · 4인 팀(조장)
 
-**프로젝트 상세 → [Notion 포트폴리오](https://zany-meeting-aba.notion.site/3e483f9aaedb80a1b9aefef7f4aa4d04)**
+**프로젝트 상세 → [Notion 포트폴리오](https://zany-meeting-aba.notion.site/0a283f9aaedb831aaf4001d3f83f2bf6)**
 
 **보고서 · 데이터 시각화 → [Google Drive](https://drive.google.com/drive/folders/1WI14IRFE8Bj-bjeGWOa4R-xE43xJDz5G)**
 
